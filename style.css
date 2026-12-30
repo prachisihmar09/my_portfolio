@@ -1,0 +1,319 @@
+/* ===== CLEAN PORTFOLIO STYLES ===== */
+/* Keeps the white navbar with dark links and purple hover effect. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #29213d;
+    background: #f8f5ff;
+    line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+/* Supports both <nav> and the .navbar class used in many portfolio layouts. */
+nav,
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding: 18px 7%;
+    background: #ffffff;
+    color: #29213d;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.navbar h2,
+nav h2 {
+    color: #7544d6;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a,
+.navbar a,
+.nav-links a {
+    color: #29213d;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+nav a:hover,
+.navbar a:hover,
+.nav-links a:hover {
+    color: #7846d8;
+}
+
+/* ===== HERO / HOME ===== */
+.hero {
+    min-height: 440px;
+    padding: 85px 8%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #eee4ff, #fceafa);
+}
+
+.hero-text {
+    max-width: 700px;
+}
+
+.tagline {
+    color: #7544d6;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 56px);
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.hero h1 span {
+    color: #7946d8;
+}
+
+.hero h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+}
+
+.btn,
+button {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 26px;
+    border: 0;
+    border-radius: 8px;
+    background: #7544d6;
+    color: #ffffff;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.btn:hover,
+button:hover {
+    background: #4d279b;
+    transform: translateY(-2px);
+}
+
+/* ===== GENERAL SECTIONS ===== */
+section {
+    padding: 70px 8%;
+    scroll-margin-top: 85px;
+}
+
+section h2 {
+    margin-bottom: 30px;
+    color: #6839c0;
+    font-size: clamp(28px, 4vw, 40px);
+    text-align: center;
+}
+
+/* ===== ABOUT ===== */
+#about {
+    background: #f8f5ff;
+    text-align: center;
+}
+
+.about-card,
+.about-content,
+#about .card {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.about-card h3,
+.about-content h3 {
+    color: #7544d6;
+    margin-bottom: 14px;
+}
+
+.about-card p,
+.about-content p,
+#about p {
+    line-height: 1.8;
+}
+
+/* ===== EDUCATION, SKILLS AND PROJECTS ===== */
+#education,
+#projects {
+    background: #ffffff;
+    text-align: center;
+}
+
+#skills {
+    background: #f8f5ff;
+    text-align: center;
+}
+
+.card-container,
+.cards-container,
+.education-container,
+.skills-container,
+.projects-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.card,
+.education-card,
+.skill-card,
+.project-card {
+    width: min(100%, 280px);
+    padding: 28px 24px;
+    margin: 8px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skill-card {
+    background: #ffffff;
+}
+
+.card:hover,
+.education-card:hover,
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(112, 64, 197, 0.16);
+}
+
+.card h3,
+.education-card h3,
+.skill-card h3,
+.project-card h3 {
+    color: #7544d6;
+    margin-bottom: 12px;
+}
+
+/* ===== CONTACT ===== */
+#contact {
+    background: #f8f5ff;
+    text-align: center;
+}
+
+.contact-card {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+#contact a {
+    color: #7544d6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#contact a:hover {
+    color: #4d279b;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    padding: 22px;
+    background: #29213d;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+    nav,
+    .navbar {
+        flex-direction: column;
+        gap: 14px;
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    nav a,
+    .navbar a,
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 360px;
+        padding: 65px 7%;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+
+    .about-card,
+    .about-content,
+    .contact-card {
+        padding: 24px;
+    }
+
+    .card,
+    .education-card,
+    .skill-card,
+    .project-card {
+        width: 100%;
+        max-width: 360px;
+        margin: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+}
